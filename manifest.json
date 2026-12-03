@@ -1,0 +1,9 @@
+{
+  "name": "My Study My Rules",
+  "short_name": "My Study My Rules",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#15803d",
+  "description": "Smart Class 12 RBSE English Medium Study Planner & AI Learning Management App"
+}
